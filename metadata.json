@@ -1,0 +1,72 @@
+{
+  "siteId": "dumbbell-strength-training",
+  "generatedAt": "2026-06-05T16:13:52.767299",
+  "categories": [
+    "beginner-dumbbell-strength-training",
+    "advanced-dumbbell-strength-training",
+    "tips-dumbbell-strength-training",
+    "history-dumbbell-strength-training",
+    "trending-dumbbell-strength-training",
+    "tutorials-dumbbell-strength-training"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-dumbbell-strength-training",
+      "category_name": "Beginner Dumbbell Strength Training"
+    },
+    {
+      "category_slug": "advanced-dumbbell-strength-training",
+      "category_name": "Advanced Dumbbell Strength Training"
+    },
+    {
+      "category_slug": "tips-dumbbell-strength-training",
+      "category_name": "Dumbbell Strength Training Tips"
+    },
+    {
+      "category_slug": "history-dumbbell-strength-training",
+      "category_name": "Dumbbell Strength Training History"
+    },
+    {
+      "category_slug": "trending-dumbbell-strength-training",
+      "category_name": "Trending Dumbbell Strength Training"
+    },
+    {
+      "category_slug": "tutorials-dumbbell-strength-training",
+      "category_name": "Dumbbell Strength Training Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "dumbbell-strength-training",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "name": "Roboto",
+      "family": "'Roboto', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');"
+    },
+    "layout": "minimal",
+    "border_radius": "24px",
+    "box_shadow": "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05)",
+    "article_card_style": "masonry",
+    "header_style": "centered",
+    "footer_style": "detailed",
+    "modules": [
+      "category-highlights",
+      "newsletter-signup",
+      "recent-comments",
+      "about-widget",
+      "social-links",
+      "trending-articles"
+    ],
+    "site_title": "Dumbbell Strength Training Central",
+    "articles_per_row": 3
+  }
+}
